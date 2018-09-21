@@ -5,7 +5,7 @@
 
 ***
 
-# Lecture 1 Slides
+# [Lecture 1 (BIS Planning) Slides](https://drive.google.com/file/d/1e1GyasUGTseVS1SQkKKSwCJL_KUKKlVO/view?usp=sharing)
 
 
 ***
