@@ -5,10 +5,9 @@
 
 ***
 
-# [Lecture 1 Slides](https://drive.google.com/file/d/1tKKirGEGHv0NfILMfqqjctt01QdzSNTN/view?usp=sharing)
-
+# Lecture 1 Slides
 
 
 ***
 
-# Lecture 2:
+# [Lecture 2 Slides](https://drive.google.com/file/d/1tKKirGEGHv0NfILMfqqjctt01QdzSNTN/view?usp=sharing)
